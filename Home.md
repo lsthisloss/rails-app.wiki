@@ -11,7 +11,7 @@ ITEM page
 
 EDIT/CREATE (only admin)
 
-![image](https://user-images.githubusercontent.com/66689123/225367513-79e12f4a-7ce9-4bf1-950a-ccdd1edf9255.png)
+![image](https://user-images.githubusercontent.com/66689123/225367608-d377a1da-001a-4dd7-a271-74ff10b9960d.png)
 
 Change the data (user only)
 
