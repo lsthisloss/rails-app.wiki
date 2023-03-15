@@ -1,6 +1,6 @@
 Welcome to the rails-app wiki!
 
-Simple rails app with CRUD operations and user roles (user/admin) with read-only for user
+Simple rails app with CRUD operations and user roles (user/admin) 
 
 Welcome page
 ![image](https://user-images.githubusercontent.com/66689123/225366970-2f244a4c-c987-49b7-800e-e89deb74011f.png)
